@@ -1,0 +1,25 @@
+sampling_basis,system_a,system_b,metric,queries,system_a_mean,system_b_mean,paired_delta_a_minus_b,ci_lower,ci_upper,bootstrap_samples,bootstrap_seed,ci_excludes_zero
+paired_main_query_sample,ColQwen retrieved page,BM25 retrieved page,exact_match,1000,0.174,0.104,0.07,0.053,0.088,10000,42007,True
+paired_main_query_sample,ColQwen retrieved page,BM25 retrieved page,token_f1,1000,0.28180408536331675,0.1750529937059435,0.10675109165737322,0.08842556797347804,0.12550352526106123,10000,42008,True
+paired_main_query_sample,ColQwen retrieved page,BM25 retrieved page,anls,1000,0.21333135618959614,0.12653263267724205,0.08679872351235413,0.06745037840050852,0.1068128873572162,10000,42009,True
+paired_main_query_sample,ColQwen retrieved page,BM25 retrieved page,numeric_relaxed_accuracy,476,0.523109243697479,0.30462184873949577,0.2184873949579832,0.17857142857142858,0.2605042016806723,10000,42010,True
+paired_main_query_sample,RRF hybrid retrieved page,BM25 retrieved page,exact_match,1000,0.172,0.104,0.068,0.052,0.086,10000,43016,True
+paired_main_query_sample,RRF hybrid retrieved page,BM25 retrieved page,token_f1,1000,0.27726135561116616,0.1750529937059435,0.10220836190522263,0.08448444183248029,0.120181378151135,10000,43017,True
+paired_main_query_sample,RRF hybrid retrieved page,BM25 retrieved page,anls,1000,0.2105679622657184,0.12653263267724205,0.08403532958847633,0.06550031771990839,0.10310428639820583,10000,43018,True
+paired_main_query_sample,RRF hybrid retrieved page,BM25 retrieved page,numeric_relaxed_accuracy,476,0.5063025210084033,0.30462184873949577,0.20168067226890757,0.16176470588235295,0.2415966386554622,10000,43019,True
+paired_main_query_sample,RRF hybrid retrieved page,ColQwen retrieved page,exact_match,1000,0.172,0.174,-0.002,-0.009,0.005,10000,44025,False
+paired_main_query_sample,RRF hybrid retrieved page,ColQwen retrieved page,token_f1,1000,0.27726135561116616,0.28180408536331675,-0.004542729752150604,-0.013010026438414975,0.003741388543689784,10000,44026,False
+paired_main_query_sample,RRF hybrid retrieved page,ColQwen retrieved page,anls,1000,0.2105679622657184,0.21333135618959614,-0.002763393923877795,-0.011360483870967742,0.005863465395118621,10000,44027,False
+paired_main_query_sample,RRF hybrid retrieved page,ColQwen retrieved page,numeric_relaxed_accuracy,476,0.5063025210084033,0.523109243697479,-0.01680672268907563,-0.03571428571428571,0.0021008403361344537,10000,44028,False
+paired_main_query_sample,Gold/oracle page,BM25 retrieved page,exact_match,1000,0.336,0.104,0.232,0.206,0.259,10000,45034,True
+paired_main_query_sample,Gold/oracle page,BM25 retrieved page,token_f1,1000,0.49386506018510645,0.1750529937059435,0.31881206647916294,0.2939326069083119,0.3435451186974433,10000,45035,True
+paired_main_query_sample,Gold/oracle page,BM25 retrieved page,anls,1000,0.3951502604693345,0.12653263267724205,0.2686176277920925,0.24166938534692473,0.2958607578166181,10000,45036,True
+paired_main_query_sample,Gold/oracle page,BM25 retrieved page,numeric_relaxed_accuracy,476,0.8235294117647058,0.30462184873949577,0.5189075630252101,0.47478991596638653,0.5651260504201681,10000,45037,True
+paired_main_query_sample,Gold/oracle page,ColQwen retrieved page,exact_match,1000,0.336,0.174,0.162,0.139,0.186,10000,46043,True
+paired_main_query_sample,Gold/oracle page,ColQwen retrieved page,token_f1,1000,0.49386506018510645,0.28180408536331675,0.21206097482178968,0.18916805148287008,0.2351588763630525,10000,46044,True
+paired_main_query_sample,Gold/oracle page,ColQwen retrieved page,anls,1000,0.3951502604693345,0.21333135618959614,0.18181890427973835,0.1582583317961821,0.20557005832577757,10000,46045,True
+paired_main_query_sample,Gold/oracle page,ColQwen retrieved page,numeric_relaxed_accuracy,476,0.8235294117647058,0.523109243697479,0.3004201680672269,0.2605042016806723,0.34243697478991597,10000,46046,True
+paired_main_query_sample,Gold/oracle page,RRF hybrid retrieved page,exact_match,1000,0.336,0.172,0.164,0.14,0.188,10000,47052,True
+paired_main_query_sample,Gold/oracle page,RRF hybrid retrieved page,token_f1,1000,0.49386506018510645,0.27726135561116616,0.21660370457394026,0.19406314067740157,0.23941010183017064,10000,47053,True
+paired_main_query_sample,Gold/oracle page,RRF hybrid retrieved page,anls,1000,0.3951502604693345,0.2105679622657184,0.18458229820361619,0.16049330512098262,0.20854758129938733,10000,47054,True
+paired_main_query_sample,Gold/oracle page,RRF hybrid retrieved page,numeric_relaxed_accuracy,476,0.8235294117647058,0.5063025210084033,0.3172268907563025,0.2773109243697479,0.3592436974789916,10000,47055,True

@@ -1,0 +1,35 @@
+sampling_basis,correctness_rule,source_system,category,count,percentage,queries
+representative_main_sample,exact_match,BM25 retrieved page,evidence_and_generation_success,95,0.095,1000
+representative_main_sample,exact_match,BM25 retrieved page,generation_failure_given_gold_page,214,0.214,1000
+representative_main_sample,exact_match,BM25 retrieved page,answer_correct_despite_wrong_page,9,0.009,1000
+representative_main_sample,exact_match,BM25 retrieved page,retrieval_associated_loss_supported_by_oracle,233,0.233,1000
+representative_main_sample,exact_match,BM25 retrieved page,unresolved_wrong_page_and_oracle_failure,449,0.449,1000
+representative_main_sample,exact_match,ColQwen retrieved page,evidence_and_generation_success,167,0.167,1000
+representative_main_sample,exact_match,ColQwen retrieved page,generation_failure_given_gold_page,374,0.374,1000
+representative_main_sample,exact_match,ColQwen retrieved page,answer_correct_despite_wrong_page,7,0.007,1000
+representative_main_sample,exact_match,ColQwen retrieved page,retrieval_associated_loss_supported_by_oracle,165,0.165,1000
+representative_main_sample,exact_match,ColQwen retrieved page,unresolved_wrong_page_and_oracle_failure,287,0.287,1000
+representative_main_sample,exact_match,RRF hybrid retrieved page,evidence_and_generation_success,162,0.162,1000
+representative_main_sample,exact_match,RRF hybrid retrieved page,generation_failure_given_gold_page,353,0.353,1000
+representative_main_sample,exact_match,RRF hybrid retrieved page,answer_correct_despite_wrong_page,10,0.01,1000
+representative_main_sample,exact_match,RRF hybrid retrieved page,retrieval_associated_loss_supported_by_oracle,168,0.168,1000
+representative_main_sample,exact_match,RRF hybrid retrieved page,unresolved_wrong_page_and_oracle_failure,307,0.307,1000
+representative_main_sample,exact_match,Gold/oracle page,oracle_success,336,0.336,1000
+representative_main_sample,exact_match,Gold/oracle page,oracle_generation_limitation,664,0.664,1000
+representative_main_sample,anls_at_least_0.5,BM25 retrieved page,evidence_and_generation_success,115,0.115,1000
+representative_main_sample,anls_at_least_0.5,BM25 retrieved page,generation_failure_given_gold_page,194,0.194,1000
+representative_main_sample,anls_at_least_0.5,BM25 retrieved page,answer_correct_despite_wrong_page,25,0.025,1000
+representative_main_sample,anls_at_least_0.5,BM25 retrieved page,retrieval_associated_loss_supported_by_oracle,293,0.293,1000
+representative_main_sample,anls_at_least_0.5,BM25 retrieved page,unresolved_wrong_page_and_oracle_failure,373,0.373,1000
+representative_main_sample,anls_at_least_0.5,ColQwen retrieved page,evidence_and_generation_success,211,0.211,1000
+representative_main_sample,anls_at_least_0.5,ColQwen retrieved page,generation_failure_given_gold_page,330,0.33,1000
+representative_main_sample,anls_at_least_0.5,ColQwen retrieved page,answer_correct_despite_wrong_page,24,0.024,1000
+representative_main_sample,anls_at_least_0.5,ColQwen retrieved page,retrieval_associated_loss_supported_by_oracle,195,0.195,1000
+representative_main_sample,anls_at_least_0.5,ColQwen retrieved page,unresolved_wrong_page_and_oracle_failure,240,0.24,1000
+representative_main_sample,anls_at_least_0.5,RRF hybrid retrieved page,evidence_and_generation_success,207,0.207,1000
+representative_main_sample,anls_at_least_0.5,RRF hybrid retrieved page,generation_failure_given_gold_page,308,0.308,1000
+representative_main_sample,anls_at_least_0.5,RRF hybrid retrieved page,answer_correct_despite_wrong_page,26,0.026,1000
+representative_main_sample,anls_at_least_0.5,RRF hybrid retrieved page,retrieval_associated_loss_supported_by_oracle,199,0.199,1000
+representative_main_sample,anls_at_least_0.5,RRF hybrid retrieved page,unresolved_wrong_page_and_oracle_failure,260,0.26,1000
+representative_main_sample,anls_at_least_0.5,Gold/oracle page,oracle_success,424,0.424,1000
+representative_main_sample,anls_at_least_0.5,Gold/oracle page,oracle_generation_limitation,576,0.576,1000

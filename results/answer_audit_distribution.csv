@@ -1,0 +1,31 @@
+sampling_basis,label,count,percentage,annotated_rows
+source_balanced_diagnostic_all_200,answer_formatting_or_normalization_mismatch,82,0.41,200
+source_balanced_diagnostic_all_200,correct_page_chart_or_visual_interpretation_failure,5,0.025,200
+source_balanced_diagnostic_all_200,correct_page_missed_text_span,13,0.065,200
+source_balanced_diagnostic_all_200,correct_page_numeric_or_unit_reasoning_failure,26,0.13,200
+source_balanced_diagnostic_all_200,correct_page_table_or_reading_order_failure,2,0.01,200
+source_balanced_diagnostic_all_200,wrong_evidence_page,72,0.36,200
+source_stratum:BM25 retrieved page,answer_formatting_or_normalization_mismatch,10,0.2,50
+source_stratum:BM25 retrieved page,correct_page_chart_or_visual_interpretation_failure,1,0.02,50
+source_stratum:BM25 retrieved page,correct_page_missed_text_span,1,0.02,50
+source_stratum:BM25 retrieved page,correct_page_numeric_or_unit_reasoning_failure,5,0.1,50
+source_stratum:BM25 retrieved page,correct_page_table_or_reading_order_failure,1,0.02,50
+source_stratum:BM25 retrieved page,wrong_evidence_page,32,0.64,50
+source_stratum:ColQwen retrieved page,answer_formatting_or_normalization_mismatch,13,0.26,50
+source_stratum:ColQwen retrieved page,correct_page_chart_or_visual_interpretation_failure,1,0.02,50
+source_stratum:ColQwen retrieved page,correct_page_missed_text_span,5,0.1,50
+source_stratum:ColQwen retrieved page,correct_page_numeric_or_unit_reasoning_failure,7,0.14,50
+source_stratum:ColQwen retrieved page,correct_page_table_or_reading_order_failure,0,0.0,50
+source_stratum:ColQwen retrieved page,wrong_evidence_page,24,0.48,50
+source_stratum:Gold/oracle page,answer_formatting_or_normalization_mismatch,39,0.78,50
+source_stratum:Gold/oracle page,correct_page_chart_or_visual_interpretation_failure,1,0.02,50
+source_stratum:Gold/oracle page,correct_page_missed_text_span,2,0.04,50
+source_stratum:Gold/oracle page,correct_page_numeric_or_unit_reasoning_failure,5,0.1,50
+source_stratum:Gold/oracle page,correct_page_table_or_reading_order_failure,1,0.02,50
+source_stratum:Gold/oracle page,wrong_evidence_page,2,0.04,50
+source_stratum:RRF hybrid retrieved page,answer_formatting_or_normalization_mismatch,20,0.4,50
+source_stratum:RRF hybrid retrieved page,correct_page_chart_or_visual_interpretation_failure,2,0.04,50
+source_stratum:RRF hybrid retrieved page,correct_page_missed_text_span,5,0.1,50
+source_stratum:RRF hybrid retrieved page,correct_page_numeric_or_unit_reasoning_failure,9,0.18,50
+source_stratum:RRF hybrid retrieved page,correct_page_table_or_reading_order_failure,0,0.0,50
+source_stratum:RRF hybrid retrieved page,wrong_evidence_page,14,0.28,50

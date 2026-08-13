@@ -1,0 +1,201 @@
+annotation_id,query_id,source_system,selection_seed,double_code_required
+QA-0001,lmms-lab/DocVQA-3636,BM25 retrieved page,42008,False
+QA-0002,lmms-lab/DocVQA-2042,ColQwen retrieved page,42008,False
+QA-0003,lmms-lab/DocVQA-3795,RRF hybrid retrieved page,42008,False
+QA-0004,lmms-lab/DocVQA-3295,RRF hybrid retrieved page,42008,False
+QA-0005,lmms-lab/DocVQA-3902,RRF hybrid retrieved page,42008,False
+QA-0006,lmms-lab/DocVQA-3344,Gold/oracle page,42008,True
+QA-0007,lmms-lab/DocVQA-3896,BM25 retrieved page,42008,False
+QA-0008,lmms-lab/DocVQA-1896,RRF hybrid retrieved page,42008,False
+QA-0009,lmms-lab/DocVQA-3014,ColQwen retrieved page,42008,True
+QA-0010,lmms-lab/DocVQA-3828,ColQwen retrieved page,42008,False
+QA-0011,lmms-lab/DocVQA-744,ColQwen retrieved page,42008,True
+QA-0012,lmms-lab/DocVQA-1299,ColQwen retrieved page,42008,False
+QA-0013,lmms-lab/DocVQA-4451,ColQwen retrieved page,42008,False
+QA-0014,lmms-lab/DocVQA-1839,BM25 retrieved page,42008,False
+QA-0015,lmms-lab/DocVQA-1574,ColQwen retrieved page,42008,False
+QA-0016,lmms-lab/DocVQA-3351,RRF hybrid retrieved page,42008,False
+QA-0017,lmms-lab/DocVQA-1066,RRF hybrid retrieved page,42008,False
+QA-0018,lmms-lab/DocVQA-980,RRF hybrid retrieved page,42008,True
+QA-0019,lmms-lab/DocVQA-328,RRF hybrid retrieved page,42008,False
+QA-0020,lmms-lab/DocVQA-1566,BM25 retrieved page,42008,False
+QA-0021,lmms-lab/DocVQA-1961,ColQwen retrieved page,42008,True
+QA-0022,lmms-lab/DocVQA-2711,ColQwen retrieved page,42008,False
+QA-0023,lmms-lab/DocVQA-1231,Gold/oracle page,42008,False
+QA-0024,lmms-lab/DocVQA-3821,RRF hybrid retrieved page,42008,False
+QA-0025,lmms-lab/DocVQA-486,BM25 retrieved page,42008,True
+QA-0026,lmms-lab/DocVQA-2896,Gold/oracle page,42008,False
+QA-0027,lmms-lab/DocVQA-4208,RRF hybrid retrieved page,42008,False
+QA-0028,lmms-lab/DocVQA-559,ColQwen retrieved page,42008,False
+QA-0029,lmms-lab/DocVQA-3120,RRF hybrid retrieved page,42008,False
+QA-0030,lmms-lab/DocVQA-3228,Gold/oracle page,42008,False
+QA-0031,lmms-lab/DocVQA-2877,BM25 retrieved page,42008,False
+QA-0032,lmms-lab/DocVQA-1667,RRF hybrid retrieved page,42008,False
+QA-0033,lmms-lab/DocVQA-1086,RRF hybrid retrieved page,42008,False
+QA-0034,lmms-lab/DocVQA-408,BM25 retrieved page,42008,False
+QA-0035,lmms-lab/DocVQA-2630,BM25 retrieved page,42008,False
+QA-0036,lmms-lab/DocVQA-1620,BM25 retrieved page,42008,False
+QA-0037,lmms-lab/DocVQA-1899,Gold/oracle page,42008,False
+QA-0038,lmms-lab/DocVQA-3677,Gold/oracle page,42008,False
+QA-0039,lmms-lab/DocVQA-2634,BM25 retrieved page,42008,False
+QA-0040,lmms-lab/DocVQA-719,ColQwen retrieved page,42008,True
+QA-0041,lmms-lab/DocVQA-3851,RRF hybrid retrieved page,42008,False
+QA-0042,lmms-lab/DocVQA-4915,BM25 retrieved page,42008,False
+QA-0043,lmms-lab/DocVQA-3939,RRF hybrid retrieved page,42008,True
+QA-0044,lmms-lab/DocVQA-495,Gold/oracle page,42008,False
+QA-0045,lmms-lab/DocVQA-2467,BM25 retrieved page,42008,False
+QA-0046,lmms-lab/DocVQA-4622,Gold/oracle page,42008,False
+QA-0047,lmms-lab/DocVQA-2958,BM25 retrieved page,42008,False
+QA-0048,lmms-lab/DocVQA-4929,BM25 retrieved page,42008,False
+QA-0049,lmms-lab/DocVQA-3358,RRF hybrid retrieved page,42008,True
+QA-0050,lmms-lab/DocVQA-3937,RRF hybrid retrieved page,42008,False
+QA-0051,lmms-lab/DocVQA-348,ColQwen retrieved page,42008,False
+QA-0052,lmms-lab/DocVQA-3880,Gold/oracle page,42008,False
+QA-0053,lmms-lab/DocVQA-3545,ColQwen retrieved page,42008,False
+QA-0054,lmms-lab/DocVQA-3503,RRF hybrid retrieved page,42008,False
+QA-0055,lmms-lab/DocVQA-4306,Gold/oracle page,42008,False
+QA-0056,lmms-lab/DocVQA-3724,ColQwen retrieved page,42008,False
+QA-0057,lmms-lab/DocVQA-2259,Gold/oracle page,42008,False
+QA-0058,lmms-lab/DocVQA-2226,Gold/oracle page,42008,False
+QA-0059,lmms-lab/DocVQA-1385,BM25 retrieved page,42008,False
+QA-0060,lmms-lab/DocVQA-2493,BM25 retrieved page,42008,True
+QA-0061,lmms-lab/DocVQA-4820,RRF hybrid retrieved page,42008,False
+QA-0062,lmms-lab/DocVQA-2736,Gold/oracle page,42008,False
+QA-0063,lmms-lab/DocVQA-358,BM25 retrieved page,42008,False
+QA-0064,lmms-lab/DocVQA-2501,ColQwen retrieved page,42008,True
+QA-0065,lmms-lab/DocVQA-4429,BM25 retrieved page,42008,True
+QA-0066,lmms-lab/DocVQA-3254,Gold/oracle page,42008,False
+QA-0067,lmms-lab/DocVQA-2413,Gold/oracle page,42008,False
+QA-0068,lmms-lab/DocVQA-402,RRF hybrid retrieved page,42008,False
+QA-0069,lmms-lab/DocVQA-1298,Gold/oracle page,42008,False
+QA-0070,lmms-lab/DocVQA-4935,RRF hybrid retrieved page,42008,False
+QA-0071,lmms-lab/DocVQA-2985,BM25 retrieved page,42008,False
+QA-0072,lmms-lab/DocVQA-4166,Gold/oracle page,42008,False
+QA-0073,lmms-lab/DocVQA-3953,RRF hybrid retrieved page,42008,False
+QA-0074,lmms-lab/DocVQA-4746,BM25 retrieved page,42008,True
+QA-0075,lmms-lab/DocVQA-3041,Gold/oracle page,42008,False
+QA-0076,lmms-lab/DocVQA-2033,ColQwen retrieved page,42008,False
+QA-0077,lmms-lab/DocVQA-425,RRF hybrid retrieved page,42008,True
+QA-0078,lmms-lab/DocVQA-4481,ColQwen retrieved page,42008,False
+QA-0079,lmms-lab/DocVQA-3003,RRF hybrid retrieved page,42008,False
+QA-0080,lmms-lab/DocVQA-1015,Gold/oracle page,42008,True
+QA-0081,lmms-lab/DocVQA-3256,Gold/oracle page,42008,False
+QA-0082,lmms-lab/DocVQA-4100,BM25 retrieved page,42008,False
+QA-0083,lmms-lab/DocVQA-3973,RRF hybrid retrieved page,42008,False
+QA-0084,lmms-lab/DocVQA-139,Gold/oracle page,42008,False
+QA-0085,lmms-lab/DocVQA-4936,RRF hybrid retrieved page,42008,False
+QA-0086,lmms-lab/DocVQA-571,Gold/oracle page,42008,False
+QA-0087,lmms-lab/DocVQA-4270,BM25 retrieved page,42008,False
+QA-0088,lmms-lab/DocVQA-1203,Gold/oracle page,42008,False
+QA-0089,lmms-lab/DocVQA-3321,ColQwen retrieved page,42008,True
+QA-0090,lmms-lab/DocVQA-4635,RRF hybrid retrieved page,42008,False
+QA-0091,lmms-lab/DocVQA-2756,ColQwen retrieved page,42008,True
+QA-0092,lmms-lab/DocVQA-76,RRF hybrid retrieved page,42008,False
+QA-0093,lmms-lab/DocVQA-2016,Gold/oracle page,42008,False
+QA-0094,lmms-lab/DocVQA-2726,BM25 retrieved page,42008,False
+QA-0095,lmms-lab/DocVQA-2669,Gold/oracle page,42008,True
+QA-0096,lmms-lab/DocVQA-3842,RRF hybrid retrieved page,42008,False
+QA-0097,lmms-lab/DocVQA-1869,BM25 retrieved page,42008,False
+QA-0098,lmms-lab/DocVQA-4955,RRF hybrid retrieved page,42008,False
+QA-0099,lmms-lab/DocVQA-1064,Gold/oracle page,42008,False
+QA-0100,lmms-lab/DocVQA-3559,RRF hybrid retrieved page,42008,False
+QA-0101,lmms-lab/DocVQA-126,ColQwen retrieved page,42008,False
+QA-0102,lmms-lab/DocVQA-2777,ColQwen retrieved page,42008,False
+QA-0103,lmms-lab/DocVQA-3701,RRF hybrid retrieved page,42008,False
+QA-0104,lmms-lab/DocVQA-1618,BM25 retrieved page,42008,False
+QA-0105,lmms-lab/DocVQA-4807,Gold/oracle page,42008,False
+QA-0106,lmms-lab/DocVQA-3714,ColQwen retrieved page,42008,False
+QA-0107,lmms-lab/DocVQA-230,ColQwen retrieved page,42008,True
+QA-0108,lmms-lab/DocVQA-4256,RRF hybrid retrieved page,42008,False
+QA-0109,lmms-lab/DocVQA-1780,Gold/oracle page,42008,False
+QA-0110,lmms-lab/DocVQA-1118,RRF hybrid retrieved page,42008,False
+QA-0111,lmms-lab/DocVQA-3237,RRF hybrid retrieved page,42008,False
+QA-0112,lmms-lab/DocVQA-4513,BM25 retrieved page,42008,True
+QA-0113,lmms-lab/DocVQA-4952,BM25 retrieved page,42008,False
+QA-0114,lmms-lab/DocVQA-2093,RRF hybrid retrieved page,42008,False
+QA-0115,lmms-lab/DocVQA-3418,BM25 retrieved page,42008,False
+QA-0116,lmms-lab/DocVQA-3339,BM25 retrieved page,42008,False
+QA-0117,lmms-lab/DocVQA-2319,Gold/oracle page,42008,False
+QA-0118,lmms-lab/DocVQA-2185,Gold/oracle page,42008,True
+QA-0119,lmms-lab/DocVQA-1311,BM25 retrieved page,42008,False
+QA-0120,lmms-lab/DocVQA-3811,ColQwen retrieved page,42008,False
+QA-0121,lmms-lab/DocVQA-4547,ColQwen retrieved page,42008,False
+QA-0122,lmms-lab/DocVQA-1434,Gold/oracle page,42008,False
+QA-0123,lmms-lab/DocVQA-4672,RRF hybrid retrieved page,42008,True
+QA-0124,lmms-lab/DocVQA-12,BM25 retrieved page,42008,False
+QA-0125,lmms-lab/DocVQA-715,Gold/oracle page,42008,False
+QA-0126,lmms-lab/DocVQA-2684,BM25 retrieved page,42008,False
+QA-0127,lmms-lab/DocVQA-4564,RRF hybrid retrieved page,42008,False
+QA-0128,lmms-lab/DocVQA-1381,ColQwen retrieved page,42008,False
+QA-0129,lmms-lab/DocVQA-991,ColQwen retrieved page,42008,False
+QA-0130,lmms-lab/DocVQA-2657,BM25 retrieved page,42008,True
+QA-0131,lmms-lab/DocVQA-3879,Gold/oracle page,42008,False
+QA-0132,lmms-lab/DocVQA-3803,BM25 retrieved page,42008,False
+QA-0133,lmms-lab/DocVQA-2257,ColQwen retrieved page,42008,False
+QA-0134,lmms-lab/DocVQA-4355,Gold/oracle page,42008,True
+QA-0135,lmms-lab/DocVQA-357,BM25 retrieved page,42008,True
+QA-0136,lmms-lab/DocVQA-2046,BM25 retrieved page,42008,True
+QA-0137,lmms-lab/DocVQA-2261,ColQwen retrieved page,42008,True
+QA-0138,lmms-lab/DocVQA-3324,RRF hybrid retrieved page,42008,False
+QA-0139,lmms-lab/DocVQA-3490,BM25 retrieved page,42008,False
+QA-0140,lmms-lab/DocVQA-4841,RRF hybrid retrieved page,42008,False
+QA-0141,lmms-lab/DocVQA-2345,ColQwen retrieved page,42008,False
+QA-0142,lmms-lab/DocVQA-2322,Gold/oracle page,42008,False
+QA-0143,lmms-lab/DocVQA-1774,BM25 retrieved page,42008,True
+QA-0144,lmms-lab/DocVQA-1414,RRF hybrid retrieved page,42008,False
+QA-0145,lmms-lab/DocVQA-3108,BM25 retrieved page,42008,False
+QA-0146,lmms-lab/DocVQA-35,Gold/oracle page,42008,False
+QA-0147,lmms-lab/DocVQA-2223,Gold/oracle page,42008,False
+QA-0148,lmms-lab/DocVQA-2112,Gold/oracle page,42008,False
+QA-0149,lmms-lab/DocVQA-4145,BM25 retrieved page,42008,True
+QA-0150,lmms-lab/DocVQA-2871,ColQwen retrieved page,42008,False
+QA-0151,lmms-lab/DocVQA-3082,ColQwen retrieved page,42008,False
+QA-0152,lmms-lab/DocVQA-1273,BM25 retrieved page,42008,False
+QA-0153,lmms-lab/DocVQA-631,ColQwen retrieved page,42008,False
+QA-0154,lmms-lab/DocVQA-3661,ColQwen retrieved page,42008,False
+QA-0155,lmms-lab/DocVQA-629,RRF hybrid retrieved page,42008,False
+QA-0156,lmms-lab/DocVQA-1843,RRF hybrid retrieved page,42008,True
+QA-0157,lmms-lab/DocVQA-4343,RRF hybrid retrieved page,42008,False
+QA-0158,lmms-lab/DocVQA-580,BM25 retrieved page,42008,True
+QA-0159,lmms-lab/DocVQA-2442,Gold/oracle page,42008,False
+QA-0160,lmms-lab/DocVQA-381,Gold/oracle page,42008,False
+QA-0161,lmms-lab/DocVQA-2460,ColQwen retrieved page,42008,False
+QA-0162,lmms-lab/DocVQA-4101,ColQwen retrieved page,42008,True
+QA-0163,lmms-lab/DocVQA-429,ColQwen retrieved page,42008,False
+QA-0164,lmms-lab/DocVQA-3311,RRF hybrid retrieved page,42008,False
+QA-0165,lmms-lab/DocVQA-45,RRF hybrid retrieved page,42008,True
+QA-0166,lmms-lab/DocVQA-4022,RRF hybrid retrieved page,42008,False
+QA-0167,lmms-lab/DocVQA-1532,ColQwen retrieved page,42008,False
+QA-0168,lmms-lab/DocVQA-1492,RRF hybrid retrieved page,42008,False
+QA-0169,lmms-lab/DocVQA-2768,Gold/oracle page,42008,False
+QA-0170,lmms-lab/DocVQA-2284,ColQwen retrieved page,42008,True
+QA-0171,lmms-lab/DocVQA-1776,ColQwen retrieved page,42008,False
+QA-0172,lmms-lab/DocVQA-38,Gold/oracle page,42008,False
+QA-0173,lmms-lab/DocVQA-4595,ColQwen retrieved page,42008,True
+QA-0174,lmms-lab/DocVQA-626,ColQwen retrieved page,42008,False
+QA-0175,lmms-lab/DocVQA-1072,ColQwen retrieved page,42008,False
+QA-0176,lmms-lab/DocVQA-2660,Gold/oracle page,42008,False
+QA-0177,lmms-lab/DocVQA-806,ColQwen retrieved page,42008,True
+QA-0178,lmms-lab/DocVQA-4789,BM25 retrieved page,42008,False
+QA-0179,lmms-lab/DocVQA-1982,ColQwen retrieved page,42008,True
+QA-0180,lmms-lab/DocVQA-4439,Gold/oracle page,42008,False
+QA-0181,lmms-lab/DocVQA-691,BM25 retrieved page,42008,False
+QA-0182,lmms-lab/DocVQA-4357,BM25 retrieved page,42008,False
+QA-0183,lmms-lab/DocVQA-1149,ColQwen retrieved page,42008,False
+QA-0184,lmms-lab/DocVQA-4538,Gold/oracle page,42008,False
+QA-0185,lmms-lab/DocVQA-1589,BM25 retrieved page,42008,False
+QA-0186,lmms-lab/DocVQA-3116,Gold/oracle page,42008,True
+QA-0187,lmms-lab/DocVQA-2879,RRF hybrid retrieved page,42008,False
+QA-0188,lmms-lab/DocVQA-3558,ColQwen retrieved page,42008,False
+QA-0189,lmms-lab/DocVQA-4777,Gold/oracle page,42008,False
+QA-0190,lmms-lab/DocVQA-1089,ColQwen retrieved page,42008,False
+QA-0191,lmms-lab/DocVQA-2681,ColQwen retrieved page,42008,False
+QA-0192,lmms-lab/DocVQA-4823,Gold/oracle page,42008,False
+QA-0193,lmms-lab/DocVQA-1636,ColQwen retrieved page,42008,True
+QA-0194,lmms-lab/DocVQA-2917,BM25 retrieved page,42008,False
+QA-0195,lmms-lab/DocVQA-2596,BM25 retrieved page,42008,False
+QA-0196,lmms-lab/DocVQA-136,RRF hybrid retrieved page,42008,False
+QA-0197,lmms-lab/DocVQA-522,BM25 retrieved page,42008,True
+QA-0198,lmms-lab/DocVQA-720,BM25 retrieved page,42008,False
+QA-0199,lmms-lab/DocVQA-4864,Gold/oracle page,42008,False
+QA-0200,lmms-lab/DocVQA-824,Gold/oracle page,42008,False

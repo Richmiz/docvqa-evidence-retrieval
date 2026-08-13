@@ -1,0 +1,74 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "docvqa-evidence-retrieval"
+version = "1.0.0"
+description = "Controlled OCR-text, visual, and hybrid evidence retrieval for document visual question answering."
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+authors = [
+  {name = "Richmond Ampah-Mensah"},
+  {name = "Muhammad Munsyarif"},
+  {name = "Muhammad Sam'an"},
+]
+dependencies = [
+  "accelerate==1.13.0",
+  "datasets==4.8.5",
+  "faiss-cpu==1.13.2",
+  "matplotlib==3.10.9",
+  "numpy==1.26.4",
+  "pandas==3.0.3",
+  "Pillow==12.2.0",
+  "PyYAML==6.0.3",
+  "scikit-learn==1.8.0",
+  "sentence-transformers==5.5.1",
+  "torch==2.12.0",
+  "tqdm==4.67.3",
+  "transformers==5.9.0",
+]
+
+[project.optional-dependencies]
+ocr = [
+  "easyocr==1.7.2",
+  "pytesseract==0.3.13",
+]
+quant = ["bitsandbytes==0.50.0"]
+dev = [
+  "pytest==9.1.1",
+  "ruff==0.16.0",
+]
+
+[project.scripts]
+boa-build-dataset = "beyond_ocr_accuracy.data.build_splits:main"
+boa-run-ocr = "beyond_ocr_accuracy.ocr.run_ocr:main"
+boa-build-document-split = "beyond_ocr_accuracy.data.document_split:main"
+boa-bm25 = "beyond_ocr_accuracy.retrieval.bm25:main"
+boa-dense-text = "beyond_ocr_accuracy.retrieval.dense_text:main"
+boa-minilm = "beyond_ocr_accuracy.retrieval.text_knn:main"
+boa-visual-retrieval = "beyond_ocr_accuracy.retrieval.visual_retriever:main"
+boa-fusion-search = "beyond_ocr_accuracy.retrieval.fusion_search:main"
+boa-locked-fusion = "beyond_ocr_accuracy.retrieval.locked_fusion:main"
+boa-build-generation-manifests = "beyond_ocr_accuracy.generation.manifests:main"
+boa-run-generation = "beyond_ocr_accuracy.generation.runner:main"
+boa-answer-analysis = "beyond_ocr_accuracy.analysis.answer_analysis:main"
+boa-ocr-audit = "beyond_ocr_accuracy.ocr.audit:main"
+boa-audit-ocr = "beyond_ocr_accuracy.ocr.run_audit_ocr:main"
+boa-external-validation = "beyond_ocr_accuracy.external_validation:main"
+boa-build-results = "beyond_ocr_accuracy.analysis.result_artifacts:main"
+boa-retrieval-diagnostics = "beyond_ocr_accuracy.analysis.retrieval_diagnostics:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

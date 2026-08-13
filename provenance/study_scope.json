@@ -1,0 +1,36 @@
+{
+  "docvqa": {
+    "candidate_trials": 2048,
+    "canonical_corpus_pages": 1207,
+    "dataset_config": "DocVQA",
+    "development_document_groups": 241,
+    "development_questions": 1003,
+    "group_key": "document_id",
+    "group_overlap": 0,
+    "normalized_input_sha256": "e90457389f0593f06a63db0380680cfa18a377050da7370d6d8a28b9eacda086",
+    "requested_dataset_id": "lmms-lab/DocVQA",
+    "resolved_dataset_id": "lmms-lab-encoder/DocVQA",
+    "source_partition": "validation",
+    "source_questions": 5000,
+    "split_seed": 42,
+    "test_document_groups": 966,
+    "test_questions": 3997
+  },
+  "model_snapshots": {
+    "BAAI/bge-m3": "5617a9f61b028005a4858fdac845db406aefb181",
+    "Qwen/Qwen2.5-VL-3B-Instruct": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+    "sentence-transformers/all-MiniLM-L6-v2": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "vidore/colqwen2-v1.0-hf": "0d3e414967fde994dd99a0ccc29bcb34b5355712"
+  },
+  "mpdocvqa": {
+    "candidate_pages": 6510,
+    "candidate_scope": "within_document",
+    "dataset_commit": "e776eeade5a631d9ae18230ed3ab6213cd063dac",
+    "external_retuning": false,
+    "questions": 5187,
+    "requested_dataset_id": "lmms-lab/MP-DocVQA",
+    "resolved_dataset_id": "lmms-lab-encoder/MP-DocVQA",
+    "source_partition": "val"
+  },
+  "study": "Text, Visual, and Hybrid Evidence Retrieval for Document Visual Question Answering"
+}

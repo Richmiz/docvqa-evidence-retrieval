@@ -1,0 +1,40 @@
+{
+  "bootstrap_samples": 2000,
+  "bootstrap_seed": 42,
+  "candidate_depth": 100,
+  "development_only": true,
+  "normalized_score_ablation": {
+    "alpha_text": 0.25,
+    "alpha_visual": 0.75,
+    "method": "robust_z_sigmoid",
+    "metrics": {
+      "mrr": 0.52331145581781,
+      "ndcg@10": 0.5709404536828901,
+      "recall@1": 0.42073778664007977,
+      "recall@10": 0.7477567298105683,
+      "recall@20": 0.8165503489531406,
+      "recall@5": 0.638085742771685
+    }
+  },
+  "output_top_k": 100,
+  "protocol_id": "docvqa-development-fusion-v1",
+  "rrf": {
+    "k": 10,
+    "metrics": {
+      "mrr": 0.6028419398077753,
+      "ndcg@10": 0.6419608957798332,
+      "recall@1": 0.5014955134596212,
+      "recall@10": 0.7786640079760718,
+      "recall@20": 0.8215353938185443,
+      "recall@5": 0.7248255234297108
+    },
+    "text_weight": 0.25,
+    "visual_weight": 1.0
+  },
+  "selection_metric": "recall@5",
+  "text_predictions_sha256": "4e693e0edcc4497530a8c25972f02cc32eeba86fab30a5043b55742a28711904",
+  "text_system": "BM25 (OCR text)",
+  "tie_break_metric": "mrr",
+  "visual_predictions_sha256": "dc2a20cc3cddf2054ee703830243139a4b0cdb949303ded2278e3e610b031271",
+  "visual_system": "ColQwen visual retrieval"
+}

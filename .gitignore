@@ -1,0 +1,29 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+.env
+*.log
+
+# Dataset records, images, OCR text, predictions, indexes, and generated outputs.
+/data/
+/outputs/
+/models/
+
+# Large model and retrieval artifacts.
+*.faiss
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+
+# Local editor and operating-system files.
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,159 @@
+experiment:
+  name: docvqa_development
+  seed: 42
+
+dataset:
+  id: lmms-lab/DocVQA
+  config_name: DocVQA
+  split: validation
+  limit: 5000
+  trust_remote_code: false
+  image_dir: data/processed/docvqa_5k_images
+  output_jsonl: data/processed/docvqa_5k_examples.jsonl
+
+document_split:
+  input_jsonl: data/processed/docvqa_5k_ocr.jsonl
+  group_key: document_id
+  development_fraction: 0.20
+  seed: 42
+  candidate_trials: 2048
+  ocr_provenance: provided_or_easyocr
+  hash_images: true
+  query_manifest_path: data/manifests/docvqa/docvqa_5k_query_split.csv
+  corpus_manifest_path: data/manifests/docvqa/docvqa_5k_corpus_manifest.csv
+  development_queries_path: data/manifests/docvqa/docvqa_5k_development_queries.jsonl
+  final_test_queries_path: data/manifests/docvqa/docvqa_5k_final_test_queries.jsonl
+  corpus_jsonl_path: data/manifests/docvqa/docvqa_5k_canonical_corpus.jsonl
+  summary_path: outputs/provenance/docvqa_5k_split_summary.json
+
+bm25_retrieval:
+  input_jsonl: data/manifests/docvqa/docvqa_5k_development_queries.jsonl
+  corpus_jsonl: data/manifests/docvqa/docvqa_5k_canonical_corpus.jsonl
+  top_k: 100
+  k1: 1.2
+  b: 0.75
+  deduplicate_corpus: true
+  index_path: data/indexes/docvqa/docvqa_5k_bm25.json.gz
+  predictions_path: data/predictions/docvqa/docvqa_5k_development_bm25_top100.jsonl
+  metrics_path: outputs/tables/docvqa_5k_development_bm25_metrics.csv
+
+dense_text_retrieval:
+  model_name: BAAI/bge-m3
+  model_commit: 5617a9f61b028005a4858fdac845db406aefb181
+  system_name: BGE-M3 dense OCR-text retrieval
+  input_jsonl: data/manifests/docvqa/docvqa_5k_development_queries.jsonl
+  corpus_jsonl: data/manifests/docvqa/docvqa_5k_canonical_corpus.jsonl
+  top_k: 100
+  batch_size: 8
+  device: auto
+  normalize_embeddings: true
+  max_seq_length: 2048
+  deduplicate_corpus: true
+  index_path: data/indexes/docvqa/docvqa_5k_bge_m3.faiss
+  predictions_path: data/predictions/docvqa/docvqa_5k_development_bge_m3_top100.jsonl
+  metrics_path: outputs/tables/docvqa_5k_development_bge_m3_metrics.csv
+
+text_retrieval:
+  model_name: sentence-transformers/all-MiniLM-L6-v2
+  model_commit: 1110a243fdf4706b3f48f1d95db1a4f5529b4d41
+  device: cpu
+  top_k: 100
+  batch_size: 32
+  normalize_embeddings: true
+  deduplicate_corpus: true
+  input_jsonl: data/manifests/docvqa/docvqa_5k_development_queries.jsonl
+  corpus_jsonl: data/manifests/docvqa/docvqa_5k_canonical_corpus.jsonl
+  index_path: data/indexes/docvqa/docvqa_5k_minilm.faiss
+  predictions_path: data/predictions/docvqa/docvqa_5k_development_minilm_top100.jsonl
+  metrics_path: outputs/tables/docvqa_5k_development_minilm_metrics.csv
+
+visual_retrieval:
+  model_name: vidore/colqwen2-v1.0-hf
+  model_commit: 0d3e414967fde994dd99a0ccc29bcb34b5355712
+  top_k: 100
+  batch_size: 1
+  query_batch_size: 1
+  score_batch_size: 8
+  diagnostic_k: 5
+  dtype: auto
+  device: auto
+  require_cuda: true
+  deduplicate_corpus: true
+  use_cache: true
+  input_jsonl: data/manifests/docvqa/docvqa_5k_development_queries.jsonl
+  corpus_jsonl: data/manifests/docvqa/docvqa_5k_canonical_corpus.jsonl
+  embedding_cache_path: data/indexes/docvqa_5k_colqwen_embeddings.pt
+  predictions_path: data/predictions/docvqa/docvqa_5k_development_colqwen_top100.jsonl
+  metrics_path: outputs/tables/docvqa_5k_development_colqwen_metrics.csv
+  diagnostics_path: outputs/tables/docvqa_5k_development_text_vs_visual_diagnostics.csv
+  comparison_path: outputs/tables/docvqa_5k_development_text_vs_visual_metrics.csv
+
+hybrid_retrieval:
+  mode: tune_development
+  text_predictions_path: data/predictions/docvqa/docvqa_5k_development_bm25_top100.jsonl
+  visual_predictions_path: data/predictions/docvqa/docvqa_5k_development_colqwen_top100.jsonl
+  candidate_depth: 100
+  top_k: 100
+  rrf_k_values: [10, 30, 60, 100]
+  rrf_text_weights: [0.25, 0.50, 0.75, 1.00]
+  rrf_visual_weight: 1.00
+  locked_development_selection:
+    rrf_k: 10
+    rrf_text_weight: 0.25
+    rrf_visual_weight: 1.00
+    normalized_score_alpha_text: 0.25
+    normalized_score_alpha_visual: 0.75
+  selection_metric: recall@5
+  tie_break_metric: mrr
+  normalized_score_method: robust_z_sigmoid
+  normalized_score_alphas: [0.25, 0.50, 0.75]
+  depth_values: [5, 20, 100]
+  bootstrap_samples: 2000
+  bootstrap_seed: 42
+  rrf_tuning_path: outputs/tables/docvqa_5k_development_rrf_tuning.csv
+  rrf_predictions_path: data/predictions/docvqa/docvqa_5k_development_rrf_top100.jsonl
+  rrf_metrics_path: outputs/tables/docvqa_5k_development_rrf_metrics.csv
+  normalized_score_tuning_path: outputs/tables/docvqa_5k_development_normalized_fusion_tuning.csv
+  normalized_score_predictions_path: data/predictions/docvqa/docvqa_5k_development_normalized_fusion_top100.jsonl
+  normalized_score_metrics_path: outputs/tables/docvqa_5k_development_normalized_fusion_metrics.csv
+  locked_config_path: outputs/provenance/fusion_protocol.json
+  depth_sensitivity_path: outputs/tables/docvqa_5k_development_rrf_depth_sensitivity.csv
+  gain_loss_path: outputs/tables/docvqa_5k_development_fusion_gain_loss.csv
+  question_type_path: outputs/tables/docvqa_5k_development_retrieval_by_question_type.csv
+  bootstrap_path: outputs/tables/docvqa_5k_development_fusion_bootstrap.csv
+
+ocr_audit:
+  corpus_jsonl: data/manifests/docvqa/docvqa_5k_canonical_corpus.jsonl
+  text_predictions_path: data/predictions/docvqa/docvqa_5k_development_bm25_top100.jsonl
+  visual_predictions_path: data/predictions/docvqa/docvqa_5k_development_colqwen_top100.jsonl
+  sample_size: 300
+  seed: 42
+  diagnostic_k: 5
+  double_code_fraction: 0.20
+  visual_only_target: 100
+  independent_ocr_engine: Tesseract 5.3.4 (eng, default segmentation)
+  independent_ocr_backend: tesseract
+  independent_ocr_gpu: cpu
+  independent_ocr_checkpoint_interval: 10
+  manifest_jsonl_path: data/manifests/docvqa/docvqa_ocr_audit_300.jsonl
+  annotation_csv_path: data/annotations/docvqa/docvqa_ocr_audit_300.csv
+  independent_ocr_output_jsonl_path: data/processed/docvqa/docvqa_ocr_audit_300_tesseract.jsonl
+  summary_path: outputs/provenance/docvqa_ocr_audit_summary.json
+  instructions_path: outputs/provenance/docvqa_ocr_audit_instructions.md
+  independent_ocr_summary_path: outputs/provenance/docvqa_ocr_audit_tesseract_summary.json
+
+ocr:
+  engine: provided_or_easyocr
+  gpu: auto
+  batch_size: 1
+  fallback_to_cpu_on_cuda_error: false
+  output_jsonl: data/processed/docvqa_5k_ocr.jsonl
+
+evaluation:
+  relevance_key: page_id
+  metrics:
+    - recall@1
+    - recall@5
+    - recall@10
+    - recall@20
+    - mrr

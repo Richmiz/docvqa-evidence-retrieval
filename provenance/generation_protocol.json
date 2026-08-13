@@ -1,0 +1,61 @@
+{
+  "answer_generation": {
+    "bitsandbytes_version": "0.50.0",
+    "bnb_4bit_compute_dtype": "bfloat16",
+    "bnb_4bit_quant_type": "nf4",
+    "bnb_4bit_use_double_quant": true,
+    "diagnostic_sampling": {
+      "per_bucket": 40,
+      "prefer_disjoint_from_main": true,
+      "seed": 42006
+    },
+    "do_sample": false,
+    "load_in_4bit": true,
+    "main_sampling": {
+      "design": "simple_random_sample_without_replacement",
+      "sample_size": 1000,
+      "seed": 42005
+    },
+    "max_new_tokens": 48,
+    "model_commit": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+    "model_name": "Qwen/Qwen2.5-VL-3B-Instruct",
+    "prompt_hash": "dd1debb594367e8e5a591638bb083100bd1eda201ac939251d4f8c890de6192b",
+    "run_id": "docvqa-evidence-qwen-6628554-bnb4",
+    "seed": 42,
+    "sources": [
+      "BM25 retrieved page",
+      "ColQwen retrieved page",
+      "RRF hybrid retrieved page",
+      "Gold/oracle page"
+    ]
+  },
+  "final_test_queries_sha256": "1fd904b019ef8465c8f7da3da0b49ceb297379065e0c30c96d07c41690bfb0b2",
+  "locked_on": "2026-07-31",
+  "protocol_id": "docvqa-evidence-qwen-6628554-bnb4",
+  "protocol_version": 1,
+  "resolved_final_config_sha256": "a7f1854c386f88a23d7f5824a02f73fa31720595e2970d9a4269bb1097bc904d",
+  "retrieval": {
+    "bm25": {
+      "b": 0.75,
+      "k1": 1.2
+    },
+    "candidate_depth": 100,
+    "fusion": {
+      "k": 10,
+      "method": "weighted reciprocal-rank fusion",
+      "selected_on_development_only": true,
+      "selection_metric": "recall@5",
+      "text_weight": 0.25,
+      "tie_break_metric": "mrr",
+      "visual_weight": 1.0
+    }
+  },
+  "uncertainty": {
+    "answer_samples": 10000,
+    "answer_seed": 42007,
+    "interval": "percentile_95",
+    "method": "paired nonparametric query bootstrap",
+    "retrieval_samples": 10000,
+    "retrieval_seed": 42
+  }
+}

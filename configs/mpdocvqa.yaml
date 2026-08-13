@@ -1,0 +1,123 @@
+experiment:
+  name: mpdocvqa_transfer
+  seed: 42
+
+dataset:
+  id: lmms-lab/MP-DocVQA
+  split: val
+  output_jsonl: data/manifests/mpdocvqa/mpdocvqa_val_queries.jsonl
+
+text_retrieval:
+  model_name: sentence-transformers/all-MiniLM-L6-v2
+  model_commit: 1110a243fdf4706b3f48f1d95db1a4f5529b4d41
+  top_k: 100
+  predictions_path: data/predictions/mpdocvqa/mpdocvqa_val_minilm_unused.jsonl
+
+external_validation:
+  dataset_id: lmms-lab/MP-DocVQA
+  resolved_dataset_id: lmms-lab-encoder/MP-DocVQA
+  dataset_commit: e776eeade5a631d9ae18230ed3ab6213cd063dac
+  split: val
+  expected_rows: 5187
+  candidate_scope: within_document
+  candidate_page_ids_metadata_key: candidate_page_ids
+  allow_smoke_limit: false
+  metadata_timeout_seconds: 20
+  minimum_free_gib: 30
+  cache_dir: data/raw/mpdocvqa/mpdocvqa_hf_cache
+  image_dir: data/processed/mpdocvqa/mpdocvqa_val_images
+  query_manifest_path: data/manifests/mpdocvqa/mpdocvqa_val_queries.jsonl
+  corpus_manifest_path: data/manifests/mpdocvqa/mpdocvqa_val_corpus.jsonl
+  preparation_summary_path: outputs/external/mpdocvqa_preparation_summary.json
+  preflight_path: outputs/external/mpdocvqa_preflight.json
+  ocr_summary_path: outputs/external/mpdocvqa_tesseract_summary.json
+
+ocr:
+  engine: tesseract
+  gpu: cpu
+  batch_size: 1
+  checkpoint_interval: 10
+  fallback_to_cpu_on_cuda_error: false
+  output_jsonl: data/processed/mpdocvqa/mpdocvqa_val_corpus_tesseract.jsonl
+
+bm25_retrieval:
+  input_jsonl: data/manifests/mpdocvqa/mpdocvqa_val_queries.jsonl
+  corpus_jsonl: data/processed/mpdocvqa/mpdocvqa_val_corpus_tesseract.jsonl
+  candidate_page_ids_metadata_key: candidate_page_ids
+  top_k: 100
+  k1: 1.2
+  b: 0.75
+  deduplicate_corpus: true
+  index_path: data/indexes/mpdocvqa/mpdocvqa_val_bm25.json.gz
+  predictions_path: data/predictions/mpdocvqa/mpdocvqa_val_bm25_top100.jsonl
+  metrics_path: outputs/external/retrieval_bm25.csv
+
+dense_text_retrieval:
+  model_name: BAAI/bge-m3
+  model_commit: 5617a9f61b028005a4858fdac845db406aefb181
+  system_name: BGE-M3 dense OCR-text retrieval
+  input_jsonl: data/manifests/mpdocvqa/mpdocvqa_val_queries.jsonl
+  corpus_jsonl: data/processed/mpdocvqa/mpdocvqa_val_corpus_tesseract.jsonl
+  candidate_page_ids_metadata_key: candidate_page_ids
+  top_k: 100
+  batch_size: 8
+  device: auto
+  normalize_embeddings: true
+  max_seq_length: 2048
+  deduplicate_corpus: true
+  index_path: data/indexes/mpdocvqa/mpdocvqa_val_bge_m3.faiss
+  predictions_path: data/predictions/mpdocvqa/mpdocvqa_val_bge_m3_top100.jsonl
+  metrics_path: outputs/external/retrieval_bge_m3.csv
+
+visual_retrieval:
+  model_name: vidore/colqwen2-v1.0-hf
+  model_commit: 0d3e414967fde994dd99a0ccc29bcb34b5355712
+  input_jsonl: data/manifests/mpdocvqa/mpdocvqa_val_queries.jsonl
+  corpus_jsonl: data/manifests/mpdocvqa/mpdocvqa_val_corpus.jsonl
+  candidate_page_ids_metadata_key: candidate_page_ids
+  top_k: 100
+  batch_size: 1
+  query_batch_size: 1
+  score_batch_size: 8
+  dtype: auto
+  device: auto
+  require_cuda: true
+  deduplicate_corpus: true
+  use_cache: true
+  embedding_cache_path: data/indexes/mpdocvqa/mpdocvqa_val_colqwen_embeddings.pt
+  predictions_path: data/predictions/mpdocvqa/mpdocvqa_val_colqwen_top100.jsonl
+  metrics_path: outputs/external/retrieval_colqwen.csv
+  diagnostics_path: outputs/external/retrieval_text_vs_visual.csv
+  comparison_path: outputs/external/retrieval_comparison.csv
+
+hybrid_retrieval:
+  mode: apply_locked_final
+  text_predictions_path: data/predictions/mpdocvqa/mpdocvqa_val_bm25_top100.jsonl
+  visual_predictions_path: data/predictions/mpdocvqa/mpdocvqa_val_colqwen_top100.jsonl
+  candidate_depth: 100
+  top_k: 100
+  rrf_k_values: [10]
+  rrf_text_weights: [0.25]
+  bootstrap_samples: 10000
+  bootstrap_seed: 52007
+  rrf_tuning_path: outputs/external/rrf_tuning_unused.csv
+  normalized_score_tuning_path: outputs/external/normalized_tuning_unused.csv
+  normalized_score_predictions_path: data/predictions/mpdocvqa/normalized_unused.jsonl
+  normalized_score_metrics_path: outputs/external/normalized_metrics_unused.csv
+  locked_config_path: outputs/provenance/fusion_protocol.json
+  development_lock_path: provenance/fusion_protocol.json
+  rrf_predictions_path: data/predictions/mpdocvqa/mpdocvqa_val_rrf_top100.jsonl
+  rrf_metrics_path: outputs/external/retrieval_rrf.csv
+  gain_loss_path: outputs/external/retrieval_rrf_gain_loss.csv
+  question_type_path: outputs/external/retrieval_by_question_type.csv
+  bootstrap_path: outputs/external/retrieval_paired_ci.csv
+  final_run_record_path: outputs/external/final_rrf_run_record.json
+
+evaluation:
+  relevance_key: page_id
+  metrics:
+    - recall@1
+    - recall@5
+    - recall@10
+    - recall@20
+    - mrr
